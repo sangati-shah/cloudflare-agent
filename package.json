@@ -1,0 +1,14 @@
+{
+  "name": "instagram-agent",
+  "version": "1.0.0",
+  "main": "src/index.ts",
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "typescript": "^5.3.3",
+    "@cloudflare/workers-types": "^4.20240828.0"
+  }
+}

@@ -1,0 +1,10 @@
+name = "instagram-agent"
+main = "src/index.ts"
+compatibility_date = "2024-09-01"
+
+[vars]
+WEBHOOK_VERIFY_TOKEN = "your_verify_token_here"
+INSTAGRAM_ACCESS_TOKEN = "your_IG_graph_api_token_here"
+
+[ai]
+binding = "AI"
